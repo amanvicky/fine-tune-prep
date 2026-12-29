@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use fine-tune-prep in your research or work, please cite it as below."
+title: "fine-tune-prep"
+authors:
+  - family-names: "Elugam"
+    given-names: "Aman"
+    alias: "amanvicky"
+repository-code: "https://github.com/amanvicky/fine-tune-prep"
+url: "https://github.com/amanvicky/fine-tune-prep"
+abstract: "A tool to validate, inspect, split and convert chat JSONL datasets before fine-tuning an LLM."
+license: MIT
